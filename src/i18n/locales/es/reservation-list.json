@@ -1,0 +1,35 @@
+{
+  "title_page": "Reservas",
+  "metrics": {
+    "resum_reservation": "Resumen de reservas",
+    "total_reservation": "Total reservas activas",
+    "month_reservation": "Añadidas este mes",
+    "last_reservation": "Se añadió la última reserva hace",
+    "online_now": "Online ahora"
+  },
+  "header": {
+    "table_title": "Historial de pedidos",
+    "table_description": "Pedidos que se han realizado",
+    "add_reservation": "Añadir reserva",
+    "table_storage": "Storage",
+    "table_order": "Order",
+    "table_devolution": "Devoluciones",
+    "table_filter": {
+      "title": "Filtro",
+      "first_camp": "Tipo de software",
+      "first_camp_placeholder": "Buscar tipo de software...",
+      "second_camp": "Propiedad",
+      "second_camp_placeholder": "Buscar propiedad...",
+      "apply": "Aplicar"
+    },
+    "table_camp": {
+      "property": "Propietario",
+      "locker": "Locker",
+      "delivery": "Repartidor",
+      "customer": "Cliente",
+      "deliveryDate": "Fecha de entrega",
+      "pickupDate": "Fecha de recogida",
+      "createdAt": "Creado"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title_page": "Prenotazioni",
+  "metrics": {
+    "resum_reservation": "Riepilogo prenotazioni",
+    "total_reservation": "Totale prenotazioni attive",
+    "month_reservation": "Aggiunte questo mese",
+    "last_reservation": "Ultima prenotazione aggiunta",
+    "online_now": "Online ora"
+  },
+  "header": {
+    "table_title": "Storico ordini",
+    "table_description": "Ordini effettuati",
+    "add_reservation": "Aggiungi prenotazione",
+    "table_storage": "Storage",
+    "table_order": "Ordine",
+    "table_devolution": "Resi",
+    "table_filter": {
+      "title": "Filtro",
+      "first_camp": "Tipo di software",
+      "first_camp_placeholder": "Cerca tipo di software...",
+      "second_camp": "Proprietà",
+      "second_camp_placeholder": "Cerca proprietà...",
+      "apply": "Applica"
+    },
+    "table_camp": {
+      "property": "Proprietario",
+      "locker": "Locker",
+      "delivery": "Corriere",
+      "customer": "Cliente",
+      "deliveryDate": "Data di consegna",
+      "pickupDate": "Data di ritiro",
+      "createdAt": "Creato"
+    }
+  }
+}

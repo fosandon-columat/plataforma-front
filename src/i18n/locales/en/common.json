@@ -1,0 +1,22 @@
+{
+  "table": {
+    "header": {
+      "searcher": "Search…"
+    },
+    "footer": {
+      "showing": "Showing",
+      "to": "to",
+      "of": "of",
+      "entries": "entries"
+    }
+  },
+  "SideBar": {
+    "menu": "Menu",
+    "dashboard": "Dashboard",
+    "locker": "Lockers",
+    "reservation": "Reservations",
+    "user": "Users",
+    "campaign": "Campaigns",
+    "administration": "Administration"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title_page": "Reservations",
+  "metrics": {
+    "resum_reservation": "Reservations Summary",
+    "total_reservation": "Total Active Reservations",
+    "month_reservation": "Added this month",
+    "last_reservation": "Last reservation added",
+    "online_now": "Online now"
+  },
+  "header": {
+    "table_title": "Order History",
+    "table_description": "Orders that have been made",
+    "add_reservation": "Add reservation",
+    "table_storage": "Storage",
+    "table_order": "Order",
+    "table_devolution": "Returns",
+    "table_filter": {
+      "title": "Filter",
+      "first_camp": "Software Type",
+      "first_camp_placeholder": "Search software type...",
+      "second_camp": "Property",
+      "second_camp_placeholder": "Search property...",
+      "apply": "Apply"
+    },
+    "table_camp": {
+      "property": "Owner",
+      "locker": "Locker",
+      "delivery": "Delivery user",
+      "customer": "Customer",
+      "deliveryDate": "Delivery date",
+      "pickupDate": "Pickup date",
+      "createdAt": "Created"
+    }
+  }
+}

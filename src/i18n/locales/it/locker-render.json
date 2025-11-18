@@ -1,0 +1,43 @@
+{
+  "title_page": "Scomparti",
+  "table": {
+    "header": {
+      "description": "Stato in tempo reale",
+      "searcher": "Cerca scomparto...",
+      "refresh": "Aggiorna",
+      "filter": {
+        "select_all": "Tutti",
+        "select_default": "Predefinito",
+        "select_mantainance": "In manutenzione",
+        "select_reserved": "Riservato",
+        "select_delivered": "Consegnato",
+        "select_blocked": "Bloccato",
+        "select_waiting": "In attesa di consegna",
+        "select_screen": "Schermo"
+      }
+    },
+    "footer": {
+      "showing": "Mostrando",
+      "to": "a",
+      "of": "di"
+    }
+  },
+  "modal": {
+    "compartment": "Scomparto ",
+    "status": "Stato:",
+    "size": "Dimensione:",
+    "temperature": "Temperatura:",
+    "article": "Articolo:",
+    "open": "Apri",
+    "reserved": "Riserva",
+    "liberate": "Libera"
+  },
+  "legend": {
+    "reserved": "Riservato",
+    "delivered": "Consegnato",
+    "blocked": "Bloccato",
+    "mantainance": "In manutenzione",
+    "waiting": "In attesa di consegna",
+    "screen": "Schermo"
+  }
+}

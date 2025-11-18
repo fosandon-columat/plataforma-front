@@ -1,0 +1,29 @@
+{
+  "title_page": "Lockers",
+  "metrics": {
+    "resum_locker": "Lockers Summary",
+    "total_locker": "Total Lockers",
+    "active_locker": "Active Lockers",
+    "inactive_locker": "Inactive Lockers",
+    "last_locker": "Last Locker"
+  },
+  "header": {
+    "table_title": "Lockers History",
+    "table_description": "List of available Lockers",
+    "add_locker": "Add Locker",
+    "table_filter": {
+      "title": "Filter",
+      "first_camp": "Software Type",
+      "first_camp_placeholder": "Search software type...",
+      "second_camp": "Property",
+      "second_camp_placeholder": "Search property...",
+      "apply": "Apply"
+    },
+    "table_camp": {
+      "name": "Name",
+      "property": "Property",
+      "softwareType": "Software Type",
+      "createdAt": "Creation Date"
+    }
+  }
+}

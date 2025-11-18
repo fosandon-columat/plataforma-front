@@ -1,0 +1,29 @@
+{
+  "title_page": "Lockers",
+  "metrics": {
+    "resum_locker": "Resumen de Lockers",
+    "total_locker": "Total de Lockers",
+    "active_locker": "Lockers Activos",
+    "inactive_locker": "Lockers Inactivos",
+    "last_locker": "Último Locker"
+  },
+  "header": {
+    "table_title": "Historial de Lockers",
+    "table_description": "Lista de Lockers disponibles",
+    "add_locker": "Añadir Locker",
+    "table_filter": {
+      "title": "Filtro",
+      "first_camp": "Tipo de software",
+      "first_camp_placeholder": "Buscar tipo de software...",
+      "second_camp": "Propiedad",
+      "second_camp_placeholder": "Buscar propiedad...",
+      "apply": "Aplicar"
+    },
+    "table_camp": {
+      "name": "Nombre",
+      "property": "Propiedad",
+      "softwareType": "Tipo de software",
+      "createdAt": "Fecha de creación"
+    }
+  }
+}

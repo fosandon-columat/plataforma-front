@@ -1,0 +1,43 @@
+{
+  "title_page": "Compartments",
+  "table": {
+    "header": {
+      "description": "Real-time status",
+      "searcher": "Search compartment...",
+      "refresh": "Refresh",
+      "filter": {
+        "select_all": "All",
+        "select_default": "Default",
+        "select_mantainance": "Under maintenance",
+        "select_reserved": "Reserved",
+        "select_delivered": "Delivered",
+        "select_blocked": "Blocked",
+        "select_waiting": "Waiting for delivery",
+        "select_screen": "Screen"
+      }
+    },
+    "footer": {
+      "showing": "Showing",
+      "to": "to",
+      "of": "of"
+    }
+  },
+  "modal": {
+    "compartment": "Compartment ",
+    "status": "Status:",
+    "size": "Size:",
+    "temperature": "Temperature:",
+    "article": "Item:",
+    "open": "Open",
+    "reserved": "Reserve",
+    "liberate": "Release"
+  },
+  "legend": {
+    "reserved": "Reserved",
+    "delivered": "Delivered",
+    "blocked": "Blocked",
+    "mantainance": "Under maintenance",
+    "waiting": "Waiting for delivery",
+    "screen": "Screen"
+  }
+}

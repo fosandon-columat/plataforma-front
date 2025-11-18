@@ -1,0 +1,30 @@
+{
+  "title_page": "Users",
+  "metrics": {
+    "resum_user": "Users Summary",
+    "total_user": "Total Users",
+    "active_user": "Active Users",
+    "new_user": "New users this month",
+    "inactive_user": "Inactive Users"
+  },
+  "header": {
+    "table_title": "Users History",
+    "table_description": "List of available users",
+    "table_user": "All users",
+    "table_freq_user": "Frequent users",
+    "table_export": "Export",
+    "table_filter": {
+      "title": "Filter",
+      "first_camp": "Software Type",
+      "first_camp_placeholder": "Search software type...",
+      "second_camp": "Property",
+      "second_camp_placeholder": "Search property...",
+      "apply": "Apply"
+    },
+    "table_camp": {
+      "name": "Name",
+      "role": "Role",
+      "createdAt": "Creation date"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "table": {
+    "header": {
+      "searcher": "Buscar…"
+    },
+    "footer": {
+      "showing": "Mostrando",
+      "to": "hasta",
+      "of": "de",
+      "entries": "entradas"
+    }
+  },
+  "SideBar": {
+    "menu": "Menú",
+    "dashboard": "Dashboard",
+    "locker": "Lockers",
+    "reservation": "Reservas",
+    "user": "Usuarios",
+    "campaign": "Campañas",
+    "administration": "Administración"
+  }
+}

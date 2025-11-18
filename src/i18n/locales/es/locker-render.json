@@ -1,0 +1,49 @@
+{
+    "title_page": "Compartimentos",
+    "table":
+    {
+        "header":
+        {
+            "description": "Estado en tiempo real",
+            "searcher": "Buscar compartimento...",
+            "refresh": "Refrescar",
+            "filter":
+            {
+                "select_all": "Todos",
+                "select_default": "Por defecto",
+                "select_mantainance": "En mantenimiento",
+                "select_reserved": "Reservado",
+                "select_delivered": "Entregado",
+                "select_blocked": "Bloqueado",
+                "select_waiting": "Espera de entrega",
+                "select_screen": "Pantalla"
+            }
+        },
+        "footer":
+        {
+            "showing": "Mostrando",
+            "to": "a",
+            "of": "de"
+        }
+    },
+    "modal":
+    {
+        "compartment": "Compartimento ",
+        "status": "Estado:",
+        "size": "Tamaño:",
+        "temperature": "Temperatura:",
+        "article": "Artículo:",
+        "open": "Abrir",
+        "reserved": "Reservar",
+        "liberate": "Liberar"
+    },
+    "legend":
+    {
+        "reserved": "Reservado",
+        "delivered": "Entregado",
+        "blocked": "Bloqueado",
+        "mantainance": "En mantenimiento",
+        "waiting": "Espera de entrega",
+        "screen": "Pantalla"
+    }
+}

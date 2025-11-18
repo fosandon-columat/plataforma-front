@@ -1,0 +1,30 @@
+{
+  "title_page": "Utenti",
+  "metrics": {
+    "resum_user": "Riepilogo utenti",
+    "total_user": "Totale utenti",
+    "active_user": "Utenti attivi",
+    "new_user": "Nuovi utenti questo mese",
+    "inactive_user": "Utenti inattivi"
+  },
+  "header": {
+    "table_title": "Storico utenti",
+    "table_description": "Lista degli utenti disponibili",
+    "table_user": "Tutti gli utenti",
+    "table_freq_user": "Utenti frequenti",
+    "table_export": "Esporta",
+    "table_filter": {
+      "title": "Filtro",
+      "first_camp": "Tipo di software",
+      "first_camp_placeholder": "Cerca tipo di software...",
+      "second_camp": "Proprietà",
+      "second_camp_placeholder": "Cerca proprietà...",
+      "apply": "Applica"
+    },
+    "table_camp": {
+      "name": "Nome",
+      "role": "Ruolo",
+      "createdAt": "Data di creazione"
+    }
+  }
+}
